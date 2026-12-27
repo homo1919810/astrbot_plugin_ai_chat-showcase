@@ -1,8 +1,10 @@
-# astrbot_plugin_ai_chat
+# AI对话 [私信/群聊]
 
-**[查看更新公告](更新公告.md)** · 私信与群聊
+[项目主页](https://github.com/homo1919810/astrbot_plugin_ai_chat-showcase) · [更新公告](https://github.com/homo1919810/astrbot_plugin_ai_chat-showcase/blob/main/更新公告.md) · [支持项目](https://afdian.com/a/41st_Product)
 
-面向 AstrBot 的 QQ 群聊与私信 AI 对话插件。
+由 41st 开发的 AstrBot 插件 `astrbot_plugin_ai_chat`，通过 aiocqhttp 接入 QQ。
+
+私信里可以连续发送几条消息，等机器人一起回复。从群聊转到私信时，可以接着刚才的话题聊。
 
 在群里，用户可以直接 @ 机器人提问，也可以接着前几条消息追问。机器人会区分个人话题和群聊话题，结合近期对话决定是否接话。
 
@@ -33,4 +35,4 @@
 
 ## 项目状态
 
-本项目闭源维护。此仓库仅用于展示项目和发布更新公告，不提供源码或安装包。
+本项目闭源维护。公开主页提供项目介绍和更新公告，不提供源码或安装包。
